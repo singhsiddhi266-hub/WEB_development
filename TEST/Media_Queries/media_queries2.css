@@ -1,0 +1,29 @@
+.grid-container{
+    height:100vh;
+    width:100vw;
+    background-color:beige;
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    grid-template-rows:repeat(3,250px);
+    justify-content:space-around;
+}
+.card{
+    height:200px;
+    border:2px solid black;
+    /* background-image: url("assets/siddhi.jpeg");
+    background-repeat: no-repeat;
+    background-position:center;
+    background-size:cover; */
+}
+.card img{
+    height:100%;
+    width:50%;
+    object-fit:contain;
+}
+@media (max-width: 768px){
+    .grid-container{
+        grid-template-columns:1fr;
+    }
+}
+
+
